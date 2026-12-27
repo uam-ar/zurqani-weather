@@ -5,15 +5,15 @@
     "lon": -91.7909,
     "timezone": "America/Chicago",
     "source": "open-meteo",
-    "generated_utc": "2026-12-27T17:43:57+00:00"
+    "generated_utc": "2026-12-27T21:50:10+00:00"
   },
   "current": {
-    "temperature_c": 10.1,
-    "feels_like_c": 5.3,
-    "humidity_pct": 61,
-    "wind_speed_kmh": 22.2,
-    "wind_dir_deg": 344,
-    "wind_gust_kmh": 38.9,
+    "temperature_c": 13.3,
+    "feels_like_c": 8.7,
+    "humidity_pct": 37,
+    "wind_speed_kmh": 15.6,
+    "wind_dir_deg": 341,
+    "wind_gust_kmh": 27.4,
     "weather_code": 0
   },
   "hourly": [
@@ -129,68 +129,68 @@
     },
     {
       "time": "2026-12-27T11:00",
-      "temperature_c": 9.8,
-      "feels_like_c": 4.7,
+      "temperature_c": 10.4,
+      "feels_like_c": 5.5,
       "precip_prob_pct": 0,
-      "wind_speed_kmh": 23.1,
-      "wind_dir_deg": 343,
-      "wind_gust_kmh": 40.0,
+      "wind_speed_kmh": 20.7,
+      "wind_dir_deg": 332,
+      "wind_gust_kmh": 35.3,
       "weather_code": 0
     },
     {
       "time": "2026-12-27T12:00",
-      "temperature_c": 10.5,
-      "feels_like_c": 5.8,
+      "temperature_c": 11.6,
+      "feels_like_c": 6.8,
       "precip_prob_pct": 0,
-      "wind_speed_kmh": 22.4,
-      "wind_dir_deg": 349,
-      "wind_gust_kmh": 38.5,
+      "wind_speed_kmh": 21.3,
+      "wind_dir_deg": 335,
+      "wind_gust_kmh": 38.9,
       "weather_code": 0
     },
     {
       "time": "2026-12-27T13:00",
-      "temperature_c": 11.2,
-      "feels_like_c": 6.9,
+      "temperature_c": 12.8,
+      "feels_like_c": 8.1,
       "precip_prob_pct": 0,
-      "wind_speed_kmh": 20.2,
-      "wind_dir_deg": 345,
+      "wind_speed_kmh": 20.6,
+      "wind_dir_deg": 337,
       "wind_gust_kmh": 34.9,
       "weather_code": 0
     },
     {
       "time": "2026-12-27T14:00",
-      "temperature_c": 11.9,
-      "feels_like_c": 7.5,
+      "temperature_c": 13.5,
+      "feels_like_c": 8.9,
       "precip_prob_pct": 0,
-      "wind_speed_kmh": 17.8,
-      "wind_dir_deg": 346,
-      "wind_gust_kmh": 30.6,
+      "wind_speed_kmh": 18.2,
+      "wind_dir_deg": 339,
+      "wind_gust_kmh": 29.5,
       "weather_code": 0
     },
     {
       "time": "2026-12-27T15:00",
-      "temperature_c": 12.1,
-      "feels_like_c": 7.8,
+      "temperature_c": 13.4,
+      "feels_like_c": 8.6,
       "precip_prob_pct": 0,
-      "wind_speed_kmh": 16.6,
-      "wind_dir_deg": 339,
-      "wind_gust_kmh": 27.7,
+      "wind_speed_kmh": 17.6,
+      "wind_dir_deg": 341,
+      "wind_gust_kmh": 27.0,
       "weather_code": 0
     },
     {
       "time": "2026-12-27T16:00",
-      "temperature_c": 11.6,
-      "feels_like_c": 7.7,
+      "temperature_c": 13.0,
+      "feels_like_c": 8.5,
       "precip_prob_pct": 0,
-      "wind_speed_kmh": 14.3,
-      "wind_dir_deg": 335,
-      "wind_gust_kmh": 27.4,
+      "wind_speed_kmh": 15.3,
+      "wind_dir_deg": 340,
+      "wind_gust_kmh": 26.6,
       "weather_code": 0
     },
     {
       "time": "2026-12-27T17:00",
-      "temperature_c": 9.5,
-      "feels_like_c": 6.8,
+      "temperature_c": 10.7,
+      "feels_like_c": 7.4,
       "precip_prob_pct": 0,
       "wind_speed_kmh": 7.7,
       "wind_dir_deg": 336,
@@ -199,84 +199,84 @@
     },
     {
       "time": "2026-12-27T18:00",
-      "temperature_c": 7.8,
-      "feels_like_c": 5.0,
+      "temperature_c": 8.6,
+      "feels_like_c": 5.2,
       "precip_prob_pct": 0,
-      "wind_speed_kmh": 7.9,
-      "wind_dir_deg": 333,
-      "wind_gust_kmh": 19.1,
+      "wind_speed_kmh": 8.2,
+      "wind_dir_deg": 340,
+      "wind_gust_kmh": 18.4,
       "weather_code": 0
     },
     {
       "time": "2026-12-27T19:00",
-      "temperature_c": 6.9,
-      "feels_like_c": 3.9,
+      "temperature_c": 7.4,
+      "feels_like_c": 4.0,
       "precip_prob_pct": 0,
       "wind_speed_kmh": 8.9,
-      "wind_dir_deg": 337,
-      "wind_gust_kmh": 24.1,
+      "wind_dir_deg": 350,
+      "wind_gust_kmh": 25.2,
       "weather_code": 0
     },
     {
       "time": "2026-12-27T20:00",
-      "temperature_c": 6.1,
-      "feels_like_c": 3.2,
+      "temperature_c": 6.5,
+      "feels_like_c": 3.0,
       "precip_prob_pct": 0,
-      "wind_speed_kmh": 8.7,
-      "wind_dir_deg": 356,
+      "wind_speed_kmh": 9.0,
+      "wind_dir_deg": 8,
       "wind_gust_kmh": 23.8,
       "weather_code": 0
     },
     {
       "time": "2026-12-27T21:00",
-      "temperature_c": 5.4,
-      "feels_like_c": 2.5,
+      "temperature_c": 5.5,
+      "feels_like_c": 2.0,
       "precip_prob_pct": 0,
-      "wind_speed_kmh": 8.0,
-      "wind_dir_deg": 9,
-      "wind_gust_kmh": 20.5,
+      "wind_speed_kmh": 8.4,
+      "wind_dir_deg": 13,
+      "wind_gust_kmh": 20.2,
       "weather_code": 0
     },
     {
       "time": "2026-12-27T22:00",
-      "temperature_c": 4.6,
-      "feels_like_c": 1.8,
+      "temperature_c": 4.7,
+      "feels_like_c": 1.2,
       "precip_prob_pct": 0,
-      "wind_speed_kmh": 6.8,
-      "wind_dir_deg": 29,
-      "wind_gust_kmh": 16.2,
+      "wind_speed_kmh": 8.2,
+      "wind_dir_deg": 19,
+      "wind_gust_kmh": 22.0,
       "weather_code": 0
     },
     {
       "time": "2026-12-27T23:00",
       "temperature_c": 3.9,
-      "feels_like_c": 1.0,
+      "feels_like_c": 0.5,
       "precip_prob_pct": 0,
-      "wind_speed_kmh": 6.5,
-      "wind_dir_deg": 37,
-      "wind_gust_kmh": 15.1,
+      "wind_speed_kmh": 7.6,
+      "wind_dir_deg": 29,
+      "wind_gust_kmh": 19.8,
       "weather_code": 0
     }
   ],
   "daily": [
     {
       "date": "2026-12-27",
-      "tmax_c": 12.1,
-      "tmin_c": 3.4,
+      "tmax_c": 13.5,
+      "tmin_c": 3.3,
       "weather_code": 3,
       "precip_prob_pct": 8
     },
     {
       "date": "2026-12-28",
       "tmax_c": 11.9,
-      "tmin_c": 0.5,
+      "tmin_c": -0.1,
       "weather_code": 3,
       "precip_prob_pct": 0
     },
     {
       "date": "2026-12-29",
       "tmax_c": 12.3,
-      "tmin_c": 1.7,
+      "tmin_c": 1.0,
       "weather_code": 3,
       "precip_prob_pct": 0
     },
@@ -292,21 +292,21 @@
       "tmax_c": 17.0,
       "tmin_c": 4.9,
       "weather_code": 3,
-      "precip_prob_pct": 4
+      "precip_prob_pct": 5
     },
     {
       "date": "2027-01-01",
       "tmax_c": 17.5,
       "tmin_c": 12.4,
       "weather_code": 3,
-      "precip_prob_pct": 3
+      "precip_prob_pct": 2
     },
     {
       "date": "2027-01-02",
       "tmax_c": 16.5,
       "tmin_c": 13.2,
       "weather_code": 3,
-      "precip_prob_pct": 14
+      "precip_prob_pct": 7
     }
   ]
 }
